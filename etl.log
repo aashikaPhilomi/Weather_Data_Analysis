@@ -1,0 +1,28 @@
+ERROR:root:Error fetching data for Chennai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=your_api_key
+ERROR:root:Error fetching data for Mumbai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Mumbai&appid=your_api_key
+ERROR:root:Error fetching data for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=your_api_key
+INFO:root:ETL Completed
+ERROR:root:Error fetching data for Chennai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=your_api_key
+ERROR:root:Error fetching data for Mumbai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Mumbai&appid=your_api_key
+ERROR:root:Error fetching data for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=your_api_key
+INFO:root:ETL Completed
+ERROR:root:Error fetching data for Chennai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=your_api_key
+ERROR:root:Error fetching data for Mumbai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Mumbai&appid=your_api_key
+ERROR:root:Error fetching data for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=your_api_key
+INFO:root:ETL Completed
+ERROR:root:Error fetching data for Chennai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=your_api_key
+ERROR:root:Error fetching data for Mumbai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Mumbai&appid=your_api_key
+ERROR:root:Error fetching data for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=your_api_key
+INFO:root:ETL Completed
+ERROR:root:Error fetching data for Chennai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=your_api_key
+ERROR:root:Error fetching data for Mumbai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Mumbai&appid=your_api_key
+ERROR:root:Error fetching data for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=your_api_key
+INFO:root:ETL Completed
+ERROR:root:Error fetching data for Chennai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=your_api_key
+ERROR:root:Error fetching data for Mumbai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Mumbai&appid=your_api_key
+ERROR:root:Error fetching data for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=your_api_key
+INFO:root:ETL Completed
+ERROR:root:Error fetching data for Chennai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Chennai&appid=your_api_key
+ERROR:root:Error fetching data for Mumbai: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Mumbai&appid=your_api_key
+ERROR:root:Error fetching data for Delhi: 401 Client Error: Unauthorized for url: https://api.openweathermap.org/data/2.5/weather?q=Delhi&appid=your_api_key
+INFO:root:ETL Completed

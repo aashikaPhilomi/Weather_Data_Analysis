@@ -1,0 +1,4 @@
+city,temperature,humidity,weather,timestamp
+Chennai,31.45,70,clear sky,2026-05-06 10:00:01
+Mumbai,29.8,75,few clouds,2026-05-06 10:00:02
+Delhi,33.2,60,haze,2026-05-06 10:00:03

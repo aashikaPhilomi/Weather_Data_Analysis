@@ -1,0 +1,178 @@
+#version: '3.9'
+#
+#services:
+#  graph_app:
+#
+#    build: .
+#
+#    container_name: graph_container
+#
+#    ports:
+#      - "9002:5000"
+#  mysql:
+#
+#    image: mysql:8
+#    container_name: main_orchastration.py
+#
+#    restart: always
+#
+#    environment:
+#      MYSQL_ROOT_PASSWORD: root
+#      MYSQL_DATABASE: weather_db
+#
+#    ports:
+#      - "3306:3306"
+#
+#    volumes:
+#      - mysql_data:/var/lib/mysql
+#      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql
+#
+#    networks:
+#      - weather_network
+#
+#
+#  weather_etl:
+#
+#    build: .
+#
+#    container_name: weather_etl_container
+#
+#    restart: always
+#
+#    depends_on:
+#      - mysql
+#
+#    environment:
+#      DB_HOST: mysql
+#      DB_USER: root
+#      DB_PASSWORD: root
+#      DB_NAME: weather_db
+#
+#    volumes:
+#      - .:/app
+#
+#    command: python databse/app/app/app/main_orchestration.py
+#
+#    networks:
+#      - weather_network
+#  flask_api:
+#
+#    build: .
+#
+#    container_name: flask_api_container
+#
+#    restart: always
+#
+#    depends_on:
+#      - mysql
+#
+#    ports:
+#      - "9002:5000"
+#
+#    environment:
+#      DB_HOST: mysql
+#      DB_USER: root
+#      DB_PASSWORD: root
+#      DB_NAME: weather_db
+#
+#    command: python app/weather_app.py
+#
+#    networks:
+#      - weather_network
+#
+#
+#volumes:
+#  mysql_data:
+#
+#
+#networks:
+#  weather_network:
+
+#services:
+#
+#  mysql:
+#    image: mysql:8
+#    container_name: mysql_container
+#
+#    restart: always
+#
+#    environment:
+#      MYSQL_ROOT_PASSWORD: root
+#      MYSQL_DATABASE: weather_db
+#
+#    ports:
+#      - "3306:3306"
+#
+#    volumes:
+#      - mysql_data:/var/lib/mysql
+#      - ./sql/init.sql:/docker-entrypoint-initdb.d/init.sql
+#
+#    networks:
+#      - weather_network
+#
+#  flask_api:
+#    build: .
+#
+#    container_name: flask_api_container
+#
+#    restart: always
+#
+#    depends_on:
+#      - mysql
+#
+#    ports:
+#      - "9002:5000"
+#
+#    environment:
+#      DB_HOST: mysql
+#      DB_USER: root
+#      DB_PASSWORD: root
+#      DB_NAME: weather_db
+#
+#    command: python Visualization.py
+#
+#    networks:
+#      - weather_network
+#
+#  weather_etl:
+#    build: .
+#
+#    container_name: weather_etl_container
+#
+#    restart: always
+#
+#    depends_on:
+#      - mysql
+#
+#    environment:
+#      DB_HOST: mysql
+#      DB_USER: root
+#      DB_PASSWORD: root
+#      DB_NAME: weather_db
+#
+#    volumes:
+#      - .:/app
+#
+#    command: python Visualization.py
+#    ports:
+#      - "9002:5000"
+#
+#    networks:
+#      - weather_network
+#
+#volumes:
+#  mysql_data:
+#
+#networks:
+#  weather_network:
+
+
+version: '3.9'
+
+services:
+
+  python_app:
+
+    build: ..
+
+    container_name: python_container
