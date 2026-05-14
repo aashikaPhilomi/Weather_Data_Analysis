@@ -1,0 +1,152 @@
+Weather Data Analyzation Visualization using ETL Pipeline
+
+ Project Overview
+
+This project is an end-to-end Python-based ETL pipeline that extracts real-time weather information, transforms and cleans the data, stores it in CSV and SQLite database format.
+
+The project simulates the workflow as follows:
+
+
+Data Extraction
+
+Data Transformation
+
+Data Loading
+
+API Integration
+
+Data Visualization
+
+
+Project Objectives
+
+The primary objectives of this project are:
+
+ * Fetch weather data from external APIs
+ * Process and clean the data using Pandas
+ * Store data into CSV and SQLite database
+ * Visualize temperature trends
+
+Basic Architecture used for this project:-
+
+Extracting the weather information(Temperature, Humidity, Cities) from API   ->  Followed Python ETL(Extract → Transform → Load) -> Cleaned and Transformed the data via Python framework library -> Finally loading it into the  CSV + SQLite Database
+
+ Technologies Used:-
+
+PyCharm -> Python Framework Library(Pandas,Matplotlib) -> Requests API -> Calls SQLite Database -> Development Matplotlib Visualization Logging Monitoring
+
+  Project Structure:-
+
+weather_ project -> app.py -> etl.py -> weather.db -> weather_data.csv -> etl.log
+
+  ETL Workflow:-
+
+ Extract Phase
+The extraction process retrieves weather data from the Open Weather API.
+
+API Parameters:
+
+City Name
+
+API Key
+
+Extracted Fields:
+
+City
+
+Temperature
+
+Humidity
+
+Weather Condition
+
+Timestamp
+
+
+ Transform Phase
+
+Data transformation is performed using Pandas.
+
+Transformation Activities:
+
+ *Temperature conversion (Kelvin → Celsius)
+ * Null value handling
+ * Duplicate removal
+ *Timestamp addition
+ *Data formatting
+
+ Load Phase:-
+
+The processed data is stored in:
+
+
+CSV file (weather_data.csv)
+
+SQLite database (weather.db)
+
+
+ Database Design
+Table: weather_table
+Column Data Type city TEXT temperature REAL humidity INTEGER weather TEXT timestamp TEXT
+
+ Flask API Endpoints
+/ Home Endpoint
+
+Purpose:
+Checks whether the API server is running.
+
+ Run ETL Endpoint
+run-etl
+
+Purpose:
+Triggers the ETL pipeline.
+
+Output:
+ETL Completed Successfully
+
+ Data Endpoint
+/data
+Purpose:
+Returns weather data in JSON format.
+Sample Output
+[  ["Chennai", 31.45, 70, "clear sky", "2026-05-06 10:00:01"],  ["Mumbai", 29.80, 75, "few clouds", "2026-05-06 10:00:02"],  ["Delhi", 33.20, 60, "haze", "2026-05-06 10:00:03"]]
+
+ Visualization
+Temperature trends are visualized using Matplotlib.
+
+Graph Features:
+
+
+X-axis → Cities / Records
+
+
+Y-axis → Temperature
+
+
+Line chart visualization
+
+
+
+ Sample Statistical Analysis
+
+The project uses describe() function from Pandas.
+
+Metrics Generated:
+
+
+Count
+
+Mean
+
+Standard Deviation
+
+Min / Max
+
+Quartiles
+
+Hence, I developed an end-to-end ETL pipeline using Python that extracts weather data from an external API, transforms it using Pandas, stores it in CSV and SQLite, and exposes the processed data using Flask APIs. I also implemented visualization to simulate a production-level data engineering workflow.
+
+
+ Conclusion
+
+This project successfully demonstrates a complete ETL and API integration workflow using Python technologies. It provides hands-on exposure to real-world data engineering concepts and backend API development.
